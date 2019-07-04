@@ -9,3 +9,5 @@
 8. Správa souborů
 9. MP, RT a vestavěné systémy
 10. Design a bezpečnost
+# Témata podrobně
+dfsfdsdfs
