@@ -1,1 +1,0 @@
-Tohle je můj vlastní postranní panel.
